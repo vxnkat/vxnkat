@@ -6,11 +6,9 @@
 
 <br>
 
-<img src="https://files.catbox.moe/1pdlnc.gif" width="130" alt="InlitX animation">
-
 <br>
 
-# `INLITX`
+# `VXNKAT`
 
 ### `Building. Breaking. Innovating.`
 
