@@ -20,7 +20,7 @@
 
 <br>
 
-<a href="[ITS ME](https://desiqlabz.zya.me)">
+<a href="https://desiqlabz.zya.me">
   <img src="https://img.shields.io/badge/WEBSITE-info.inlitx.xyz-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00E5FF">
 </a>
 
