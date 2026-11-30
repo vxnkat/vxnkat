@@ -39,4 +39,4 @@
 
 <p align="center" > <sub> </p><a href="https://github.com/vxnkat">GitHub</a> · <a href="https://VXNKAT">Website</a> </sub>
 
-<p align="center"><sub>Vxnkat ·</sub>
+<p align="center"><sub>Vxnkat ·</sub> 
