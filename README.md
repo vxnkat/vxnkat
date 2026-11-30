@@ -39,4 +39,4 @@
 
 <a href="https://github.com/vxnkat">GitHub</a> · <a href="https://VXNKAT">Website</a>
 
-<p align="center"><sub>Vxnkat · <a href="https://www.gitskins.com/readme-generator?template=community-abhishek-s-a7r4">Abhishek S</a> template by <a href="https://www.gitskins.com/creators/abhi312k5">@abhi312k5</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vxnkat">GitSkins</a></sub></p>
+<p align="center"><sub>Vxnkat ·
