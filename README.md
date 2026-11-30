@@ -12,15 +12,15 @@
 
 ### `Building. Breaking. Innovating.`
 
-<samp>HELLO THERE 👋, I'M <b>INLITX</b>.</samp>
+<samp>HELLO THERE 👋, I'M <b>VXNKAT</b>.</samp>
 
 <br>
 
-**PROGRAMMING** &nbsp;·&nbsp; **DEVELOPMENT** &nbsp;·&nbsp; **CYBERSECURITY**
+**PROGRAMMER** &nbsp;·&nbsp; **DEVELOPER** &nbsp;·&nbsp; **APP BUILDER**
 
 <br>
 
-<a href="https://info.inlitx.xyz">
+<a href="[ITS ME](https://desiqlabz.zya.me)">
   <img src="https://img.shields.io/badge/WEBSITE-info.inlitx.xyz-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00E5FF">
 </a>
 
