@@ -1,77 +1,42 @@
-<div align="center">
+## Profile
 
-<br>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vxnkat"><img src="https://www.gitskins.com/api/section/hero?username=vxnkat&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226878791%3Fu%3D483a3ef22a91f3324ab1e0d6d4e984207f015a99%26v%3D4" alt="vxnkat hero visual" /></a>
+</p>
 
-# VXNKAT
-
-**Independent Developer · Programmer · App Builder**
-
-Creating thoughtful digital experiences through design and technology.
-
-<br>
-
-<a href="https://desiqlabz.zya.me">
-  <img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/vxnkat">
-  <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=EAEAEA&height=1" width="85%"/>
-
-</div>
-
-<br>
+**Vxnkat** · Frontend or full-stack engineer
 
 ## About
 
-Hey, I'm **VXNKAT**.
+> 💻 Programmer | 🛠️ Developer  | ⚡ Learner
 
-I'm an independent developer interested in building applications, developing websites, and turning creative ideas into functional digital products.
+- 🌐 [Website](VXNKAT)
+- 👥 **0** followers · **0** following
 
-I believe great software should be simple, purposeful, and beautifully built.
+*Small, useful work over vague claims.*
 
-<br>
+## Stack
 
-## What I Do
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `GLSL` ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-| Area | Focus |
-|:---|:---|
-| Development | Building functional digital products |
-| Web Design | Modern and responsive websites |
-| App Building | Creating useful applications |
-| Creative Technology | Turning ideas into experiences |
+## Signals
 
-<br>
+<table>
+<tr><td align="center"><b>5</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>45</b><br/><sub>contributions</sub></td></tr>
+</table>
 
-## Current Focus
+## Projects
 
-- Developing new digital projects.
-- Exploring modern web technologies.
-- Improving UI/UX and frontend development.
-- Building practical tools and applications.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=vxnkat&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226878791%3Fu%3D483a3ef22a91f3324ab1e0d6d4e984207f015a99%26v%3D4" alt="vxnkat projects visual" />
+</p>
 
-<br>
+## Contact
 
-## Connect
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=vxnkat&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226878791%3Fu%3D483a3ef22a91f3324ab1e0d6d4e984207f015a99%26v%3D4" alt="vxnkat social visual" />
+</p>
 
-<div align="center">
+<a href="https://github.com/vxnkat">GitHub</a> · <a href="https://VXNKAT">Website</a>
 
-<a href="https://desiqlabz.zya.me">Portfolio</a> &nbsp; · &nbsp;
-<a href="https://github.com/vxnkat">GitHub</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=EAEAEA&height=1" width="85%"/>
-
-<br>
-
-<samp>DESIGNED WITH PURPOSE. BUILT WITH PASSION.</samp>
-
-<br><br>
-
-**© VXNKAT 2026**
-
-</div>
+<p align="center"><sub>Vxnkat · <a href="https://www.gitskins.com/readme-generator?template=community-abhishek-s-a7r4">Abhishek S</a> template by <a href="https://www.gitskins.com/creators/abhi312k5">@abhi312k5</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vxnkat">GitSkins</a></sub></p>
