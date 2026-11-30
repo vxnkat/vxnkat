@@ -37,6 +37,6 @@
   <img src="https://www.gitskins.com/api/section/social?username=vxnkat&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226878791%3Fu%3D483a3ef22a91f3324ab1e0d6d4e984207f015a99%26v%3D4" alt="vxnkat social visual" />
 </p>
 
-<a align="center" href="https://github.com/vxnkat">GitHub</a> · <a href="https://VXNKAT">Website</a>
+<p align="center" > <sub> </p><a href="https://github.com/vxnkat">GitHub</a> · <a href="https://VXNKAT">Website</a> </sub>
 
-<p align="center"><sub>Vxnkat ·
+<p align="center"><sub>Vxnkat ·</sub>
