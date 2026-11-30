@@ -1,12 +1,10 @@
 <!-- ═══════════════════════════════════════════════════════ -->
-<!--                    INLITX PROFILE                      -->
+<!--                    VXNKAT PROFILE                      -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<br>
-
-<br>
+<br><br>
 
 # `VXNKAT`
 
@@ -21,7 +19,7 @@
 <br>
 
 <a href="https://desiqlabz.zya.me">
-  <img src="https://img.shields.io/badge/WEBSITE-info.inlitx.xyz-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00E5FF">
+  <img src="https://img.shields.io/badge/WEBSITE-DesiqLabz-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="VXNKAT Website">
 </a>
 
 <br><br>
@@ -39,7 +37,7 @@
 
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/e067b79b-95f4-4fc6-9bce-98b2430dfaba" width="420" alt="InlitX visual">
+<img src="https://github.com/user-attachments/assets/e067b79b-95f4-4fc6-9bce-98b2430dfaba" width="420" alt="VXNKAT Profile Artwork">
 
 <br><br>
 
@@ -47,12 +45,12 @@
 
 ```console
 ┌──────────────────────────────────────────────┐
-│              INLITX MUSIC PLAYER             │
+│              VXNKAT MUSIC PLAYER             │
 ├──────────────────────────────────────────────┤
 │                                              │
 │  ▌▌▌▌▌▌▌▌  NOW PLAYING                        │
 │                                              │
-│  ♪  InlitX — Passion Project                 │
+│  ♪  VXNKAT — Passion Project                 │
 │                                              │
 │  0:30  ━━━━━━━●━━━━━━━━━━━━━━  3:45          │
 │                                              │
@@ -81,6 +79,6 @@
 
 <br><br>
 
-**© INLITX · ALL RIGHTS RESERVED**
+**© VXNKAT · ALL RIGHTS RESERVED**
 
 </div>
